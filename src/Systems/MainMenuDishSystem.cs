@@ -7,7 +7,6 @@ using Unity.Entities;
 namespace KitchenLib.Systems
 {
 	[UpdateBefore(typeof(CreateDishOptions))]
-	[UpdateAfter(typeof(GrantUpgrades))]
 	public class MainMenuDishDebugSystem : FranchiseFirstFrameSystem, IModSystem
 	{
 		public static List<int> MenuOptions = new List<int>();
